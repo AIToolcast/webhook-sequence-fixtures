@@ -44,3 +44,11 @@ Native n8n pinned data, provider dashboard/CLI replay and existing generic paylo
 The interface reuses AI Toolcast’s MIT-licensed Item Linking Lab stylesheet. Editing either label invalidates the old bundle until generation succeeds; no stale download is offered.
 
 See [Use a fixture bundle](USING-THE-BUNDLE.md) for an exact-repeat walkthrough, the distinction between this JSON and a runnable workflow, and a separate observation checklist.
+
+---
+
+## Production n8n Kit & Async Engineering Services
+
+- **Handing off an n8n invoice workflow to a client?** Grab the [Invoice Handoff Acceptance Kit for n8n ($49)](https://aitoolcast.com/products/n8n-invoice-handoff-kit/) — importable acceptance workflow, 15 pass/fail calibration tests, and HTML/JSON handover reports.
+- **Need webhook idempotency or an n8n workflow fixed fast?** Book a fixed-price 48-hour async sprint at [aitoolcast.com/services](https://aitoolcast.com/services/) ($349 workflow build/fix, $199 data scripts — no calls required).
+- **More free tools:** [AI Extraction Checkup](https://aitoolcast.com/tools/extraction-checkup/) · [Item Linking Lab](https://aitoolcast.com/tools/item-linking-lab/)
