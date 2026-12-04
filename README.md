@@ -4,6 +4,10 @@ Create a deterministic bundle of six fictional webhook delivery scenarios for a 
 
 The question is whether a small, labeled sequence bundle saves useful preparation work compared with hand-written arrays, native pinned data and provider test tools. That convenience is a hypothesis, not measured user demand.
 
+## Ready-to-Import n8n Webhook Idempotency Guard Pack ($29)
+
+Want the production workflows that pass all 6 replay cases out of the box? Our **[$29 n8n Webhook Idempotency & Duplicate-Order Guard Pack](https://aitoolcast.com/products/n8n-webhook-idempotency-pack/)** includes 3 importable n8n workflows (Postgres/Supabase atomic `ON CONFLICT DO NOTHING` claim, Airtable SHA-256 payload-conflict guard, and Google Sheets `replay_audit` log), SQL schema DDL, and a zero-dependency Node verification runner with an unlimited client-project license.
+
 ## Run locally
 
 For the browser interface, run `python serve.py` and open `http://127.0.0.1:8780/`. For generator tests, use Node.js 18 or later. No packages are required.
